@@ -1,6 +1,6 @@
 # 揪揪采集 · 桌面版
 
-[应用预览与下载](https://g1696153263.github.io/jiujiu-collector/)　|　[Mac 和 Windows 发布文件](https://github.com/g1696153263/jiujiu-collector/releases/tag/v1.0.0)
+[应用预览与下载](https://g1696153263.github.io/jiujiu-collector/)　|　[Mac 和 Windows 发布文件](https://github.com/g1696153263/jiujiu-collector/releases/tag/v1.0.1)
 
 揪揪采集是给短视频编导用的个人工作台。将抖音分享文案或作品表收进作品池，按点赞和收藏筛选，从口播稿提取开头、正文和结尾，再写自己的选题、受众、角度和拍法。
 
